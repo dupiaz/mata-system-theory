@@ -223,6 +223,8 @@ Mỗi "ô" trong ma trận = một loại diagram/tài liệu cần tạo:
 | **5. EVOLVE** | Diff: Old vs New | Migration Flow | Changelog |
 | **6. RETIRE** | Salvage Inventory | Shutdown Sequence | Sunset Notice |
 
+> 📎 **Sequence Diagrams chi tiết cho mỗi ô**: Xem [F2A-3d-matrix-diagrams.md](F2A-3d-matrix-diagrams.md) — 18 diagrams đầy đủ với ví dụ cross-domain.
+
 ---
 
 *Nguồn: INCOSE SE Handbook, Kruchten (1995), Simon Brown C4 Model, SysML*
